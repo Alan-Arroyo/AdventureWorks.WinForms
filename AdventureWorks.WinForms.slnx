@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AdventureWorks.Data/AdventureWorks.Data.csproj" />
+  <Project Path="AdventureWorks.Services/AdventureWorks.Services.csproj" />
+  <Project Path="AdventureWorks.WinForms/AdventureWorks.WinForms.csproj" />
+</Solution>
